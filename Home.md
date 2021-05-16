@@ -1,1 +1,1 @@
-Welcome to the Virtual Showroom wiki!
+Welcome to the virtual_showroom wiki!
