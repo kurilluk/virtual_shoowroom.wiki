@@ -15,4 +15,4 @@ https://yazelin.github.io/usc2019-RobotSim/en/2RobotSimProject.html
 # Other Software:
 ## Robot DK
 https://robodk.com/download
-*Proffesional solution for all the robots used to simulate before fabrication
+* Proffesional solution for all the robots used to simulate before fabrication
