@@ -13,4 +13,7 @@ Build UI using CSS, not GameObjects
 ### Basic Unity Canvas tutorials - Camera modes
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/OD-p1eMsyrU/0.jpg)](https://www.youtube.com/watch?v=OD-p1eMsyrU)
 
+### Text Mesh Pro - Simple pop-up text
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/_ICCSDmLCX4/0.jpg)](https://www.youtube.com/watch?v=_ICCSDmLCX4)
+
 
