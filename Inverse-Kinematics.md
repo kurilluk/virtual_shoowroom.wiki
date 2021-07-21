@@ -27,6 +27,8 @@ https://blog.unity.com/manufacturing/making-robots-more-accessible-with-forgeos-
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/AENF87zd56U/0.jpg)](https://www.youtube.com/watch?v=AENF87zd56U)
 ### (Tutorial) C# Inverse Kinematics in Unity:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/qqOAzn05fvk/0.jpg)](https://www.youtube.com/watch?v=qqOAzn05fvk)
+### (Keynote speech) Unity Digital Developer Day
+https://resources.unity.com/industrial-developer-days/industrial-digital-developer-day-june (The part with robots and Forge system starts at 1:27:00...)
 
 
 
@@ -35,4 +37,4 @@ https://blog.unity.com/manufacturing/making-robots-more-accessible-with-forgeos-
 # Other Software:
 ## Robot DK
 https://robodk.com/download
-* Proffesional solution for all the robots used to simulate before fabrication
+* Professional solution for all the robots used to simulate before fabrication
