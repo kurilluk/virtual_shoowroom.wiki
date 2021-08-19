@@ -4,3 +4,6 @@
 # Design patterns
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/qS2SPl3GE3k/0.jpg)](http://www.youtube.com/watch?v=qS2SPl3GE3k)
 https://www.youtube.com/watch?v=qS2SPl3GE3k
+
+# LERP
+https://gamedevbeginner.com/the-right-way-to-lerp-in-unity-with-examples/
