@@ -35,6 +35,10 @@ https://resources.unity.com/industrial-developer-days/industrial-digital-develop
 
 
 # Other Software:
+## Mimic (Maya plugin)
+https://github.com/AutodeskRoboticsLab/Mimic/blob/master/mimic/rigs/rigs.md
+
+
 ## Robot DK
 https://robodk.com/download
 * Professional solution for all the robots used to simulate before fabrication
